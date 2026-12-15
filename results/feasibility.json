@@ -1,0 +1,125 @@
+{
+ "dominance_condition_holds": {
+  "native/KEM": true,
+  "native/SIG": true,
+  "rp2040/KEM": true,
+  "rp2040/SIG": true,
+  "m0plus_32cycle/KEM": true,
+  "m0plus_32cycle/SIG": true
+ },
+ "n_cases": 28,
+ "unsat_cases": [
+  [
+   "low_power_sensor",
+   "SIG",
+   "RAM+energy"
+  ],
+  [
+   "smart_meter",
+   "SIG",
+   "latency"
+  ],
+  [
+   "industrial_gateway",
+   "SIG",
+   "latency"
+  ],
+  [
+   "medical_wearable",
+   "KEM",
+   "energy"
+  ],
+  [
+   "medical_wearable",
+   "SIG",
+   "latency+RAM+energy"
+  ],
+  [
+   "automotive_ecu",
+   "KEM",
+   "latency"
+  ],
+  [
+   "automotive_ecu",
+   "SIG",
+   "latency"
+  ],
+  [
+   "asset_tracker",
+   "SIG",
+   "RAM+energy"
+  ],
+  [
+   "protection_relay",
+   "SIG",
+   "latency"
+  ]
+ ],
+ "n_unsat": 9,
+ "n_feasible_label_differs_from_floor_rule": 0,
+ "n_fastest_vs_leanest_disagree": 0,
+ "v1_classes_unsat": 7,
+ "v1_classes_unsat_latency_ram_only": 6,
+ "v1_worst_mean_latency_ratio": [
+  11.794,
+  "automotive_ecu",
+  "SIG"
+ ],
+ "sensitivity": {
+  "factor=1.31/all": {
+   "n_unsat_all28": 9,
+   "n_unsat_v1_18": 7,
+   "n_switched": 0
+  },
+  "factor=1.31/no_energy": {
+   "n_unsat_all28": 8,
+   "n_unsat_v1_18": 6,
+   "n_switched": 0
+  },
+  "factor=1.5/all": {
+   "n_unsat_all28": 9,
+   "n_unsat_v1_18": 7,
+   "n_switched": 0
+  },
+  "factor=1.5/no_energy": {
+   "n_unsat_all28": 8,
+   "n_unsat_v1_18": 6,
+   "n_switched": 0
+  },
+  "factor=1.6/all": {
+   "n_unsat_all28": 9,
+   "n_unsat_v1_18": 7,
+   "n_switched": 0
+  },
+  "factor=1.6/no_energy": {
+   "n_unsat_all28": 8,
+   "n_unsat_v1_18": 6,
+   "n_switched": 0
+  },
+  "factor=2.55/all": {
+   "n_unsat_all28": 10,
+   "n_unsat_v1_18": 7,
+   "n_switched": 0
+  },
+  "factor=2.55/no_energy": {
+   "n_unsat_all28": 9,
+   "n_unsat_v1_18": 6,
+   "n_switched": 0
+  },
+  "factor=4.1/all": {
+   "n_unsat_all28": 11,
+   "n_unsat_v1_18": 8,
+   "n_switched": 0
+  },
+  "factor=4.1/no_energy": {
+   "n_unsat_all28": 9,
+   "n_unsat_v1_18": 6,
+   "n_switched": 0
+  }
+ },
+ "worst_latency_ratio": [
+  "automotive_ecu",
+  "SIG",
+  27.18
+ ]
+}

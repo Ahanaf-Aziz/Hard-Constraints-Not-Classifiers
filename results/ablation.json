@@ -1,0 +1,134 @@
+{
+ "KEM": {
+  "full_features": {
+   "dropped": [],
+   "n_features": 9,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.4447,
+   "loocv_sd": 0.0402
+  },
+  "no_min_security": {
+   "dropped": [
+    "min_security_level"
+   ],
+   "n_features": 8,
+   "random_split_mean": 0.9981,
+   "loocv_mean": 0.1269,
+   "loocv_sd": 0.0185
+  },
+  "no_tier": {
+   "dropped": [
+    "tier_native",
+    "tier_rp2040",
+    "tier_m0plus_32cycle"
+   ],
+   "n_features": 6,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.548,
+   "loocv_sd": 0.0239
+  },
+  "no_energy_budget": {
+   "dropped": [
+    "energy_budget_mj"
+   ],
+   "n_features": 8,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.376,
+   "loocv_sd": 0.0015
+  },
+  "no_latency_budget": {
+   "dropped": [
+    "latency_budget_ms"
+   ],
+   "n_features": 8,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.4173,
+   "loocv_sd": 0.0336
+  },
+  "no_ram": {
+   "dropped": [
+    "ram_kb"
+   ],
+   "n_features": 8,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.4715,
+   "loocv_sd": 0.0607
+  },
+  "no_battery_realtime": {
+   "dropped": [
+    "battery_powered",
+    "realtime"
+   ],
+   "n_features": 7,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.4244,
+   "loocv_sd": 0.0437
+  }
+ },
+ "SIG": {
+  "full_features": {
+   "dropped": [],
+   "n_features": 9,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.4461,
+   "loocv_sd": 0.0395
+  },
+  "no_min_security": {
+   "dropped": [
+    "min_security_level"
+   ],
+   "n_features": 8,
+   "random_split_mean": 0.9977,
+   "loocv_mean": 0.1291,
+   "loocv_sd": 0.0191
+  },
+  "no_tier": {
+   "dropped": [
+    "tier_native",
+    "tier_rp2040",
+    "tier_m0plus_32cycle"
+   ],
+   "n_features": 6,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.5482,
+   "loocv_sd": 0.0238
+  },
+  "no_energy_budget": {
+   "dropped": [
+    "energy_budget_mj"
+   ],
+   "n_features": 8,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.3764,
+   "loocv_sd": 0.0018
+  },
+  "no_latency_budget": {
+   "dropped": [
+    "latency_budget_ms"
+   ],
+   "n_features": 8,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.4207,
+   "loocv_sd": 0.0285
+  },
+  "no_ram": {
+   "dropped": [
+    "ram_kb"
+   ],
+   "n_features": 8,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.4732,
+   "loocv_sd": 0.0601
+  },
+  "no_battery_realtime": {
+   "dropped": [
+    "battery_powered",
+    "realtime"
+   ],
+   "n_features": 7,
+   "random_split_mean": 1.0,
+   "loocv_mean": 0.4259,
+   "loocv_sd": 0.0437
+  }
+ }
+}

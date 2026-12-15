@@ -1,0 +1,282 @@
+{
+ "m4_mlkem": {
+  "clean": {
+   "per_set": {
+    "ML-KEM-512": {
+     "time_ms": 91.044,
+     "peak_stack_bytes": 9560.0,
+     "ram_kib": 12.523
+    },
+    "ML-KEM-768": {
+     "time_ms": 146.455,
+     "peak_stack_bytes": 14480.0,
+     "ram_kib": 18.766
+    },
+    "ML-KEM-1024": {
+     "time_ms": 219.364,
+     "peak_stack_bytes": 20352.0,
+     "ram_kib": 26.094
+    }
+   },
+   "check": {
+    "time_ms": {
+     "values": [
+      91.044,
+      146.455,
+      219.364
+     ],
+     "monotone": true,
+     "min_ratio": 1.498
+    },
+    "ram_kib": {
+     "values": [
+      12.523,
+      18.766,
+      26.094
+     ],
+     "monotone": true,
+     "min_ratio": 1.391
+    }
+   }
+  },
+  "m4fspeed": {
+   "per_set": {
+    "ML-KEM-512": {
+     "time_ms": 50.478,
+     "peak_stack_bytes": 5436.0,
+     "ram_kib": 8.496
+    },
+    "ML-KEM-768": {
+     "time_ms": 83.695,
+     "peak_stack_bytes": 6468.0,
+     "ram_kib": 10.941
+    },
+    "ML-KEM-1024": {
+     "time_ms": 131.023,
+     "peak_stack_bytes": 7500.0,
+     "ram_kib": 13.543
+    }
+   },
+   "check": {
+    "time_ms": {
+     "values": [
+      50.478,
+      83.695,
+      131.023
+     ],
+     "monotone": true,
+     "min_ratio": 1.565
+    },
+    "ram_kib": {
+     "values": [
+      8.496,
+      10.941,
+      13.543
+     ],
+     "monotone": true,
+     "min_ratio": 1.238
+    }
+   }
+  },
+  "m4fstack": {
+   "per_set": {
+    "ML-KEM-512": {
+     "time_ms": 50.637,
+     "peak_stack_bytes": 2348.0,
+     "ram_kib": 5.48
+    },
+    "ML-KEM-768": {
+     "time_ms": 84.293,
+     "peak_stack_bytes": 2860.0,
+     "ram_kib": 7.418
+    },
+    "ML-KEM-1024": {
+     "time_ms": 131.631,
+     "peak_stack_bytes": 3372.0,
+     "ram_kib": 9.512
+    }
+   },
+   "check": {
+    "time_ms": {
+     "values": [
+      50.637,
+      84.293,
+      131.631
+     ],
+     "monotone": true,
+     "min_ratio": 1.562
+    },
+    "ram_kib": {
+     "values": [
+      5.48,
+      7.418,
+      9.512
+     ],
+     "monotone": true,
+     "min_ratio": 1.282
+    }
+   }
+  },
+  "m4fstack_vs_m4fspeed": {
+   "ML-KEM-512": {
+    "time_ratio": 1.0032,
+    "stack_ratio": 2.315
+   },
+   "ML-KEM-768": {
+    "time_ratio": 1.0072,
+    "stack_ratio": 2.262
+   },
+   "ML-KEM-1024": {
+    "time_ratio": 1.0046,
+    "stack_ratio": 2.224
+   }
+  }
+ },
+ "m4_mldsa": {
+  "clean": {
+   "time_ms": {
+    "values": [
+     494.311,
+     789.246,
+     1105.482
+    ],
+    "monotone": true,
+    "min_ratio": 1.401
+   },
+   "ram_kib": {
+    "values": [
+     56.902,
+     86.833,
+     131.694
+    ],
+    "monotone": true,
+    "min_ratio": 1.517
+   }
+  },
+  "m4f": {
+   "time_ms": {
+    "values": [
+     282.949,
+     463.547,
+     684.014
+    ],
+    "monotone": true,
+    "min_ratio": 1.476
+   },
+   "ram_kib": {
+    "values": [
+     49.91,
+     76.333,
+     117.194
+    ],
+    "monotone": true,
+    "min_ratio": 1.529
+   }
+  },
+  "m4fstack": {
+   "time_ms": {
+    "values": [
+     715.653,
+     1398.606,
+     2045.415
+    ],
+    "monotone": true,
+    "min_ratio": 1.462
+   },
+   "ram_kib": {
+    "values": [
+     11.105,
+     15.536,
+     19.784
+    ],
+    "monotone": true,
+    "min_ratio": 1.273
+   }
+  }
+ },
+ "esp32c6": {
+  "full_exchange": {
+   "KEM": {
+    "values": [
+     339.198,
+     546.661,
+     836.713
+    ],
+    "monotone": true,
+    "min_ratio": 1.531
+   },
+   "SIG": {
+    "values": [
+     1548.968,
+     2584.721,
+     4153.379
+    ],
+    "monotone": true,
+    "min_ratio": 1.607
+   }
+  },
+  "per_operation": {
+   "KEM/keygen": {
+    "values": [
+     103.153,
+     170.962,
+     262.557
+    ],
+    "monotone": true,
+    "min_ratio": 1.536
+   },
+   "KEM/encaps": {
+    "values": [
+     106.64,
+     170.789,
+     264.323
+    ],
+    "monotone": true,
+    "min_ratio": 1.548
+   },
+   "KEM/decaps": {
+    "values": [
+     129.405,
+     204.91,
+     309.833
+    ],
+    "monotone": true,
+    "min_ratio": 1.512
+   },
+   "SIG/keygen": {
+    "values": [
+     395.362,
+     716.231,
+     1232.915
+    ],
+    "monotone": true,
+    "min_ratio": 1.721
+   },
+   "SIG/sign": {
+    "values": [
+     774.266,
+     1203.685,
+     1735.696
+    ],
+    "monotone": true,
+    "min_ratio": 1.442
+   },
+   "SIG/verify": {
+    "values": [
+     379.34,
+     664.805,
+     1184.768
+    ],
+    "monotone": true,
+    "min_ratio": 1.753
+   }
+  }
+ },
+ "summary": {
+  "m4_all_monotone": true,
+  "m4_min_ratio": 1.238,
+  "esp32c6_all_monotone": true,
+  "esp32c6_min_ratio_full_exchange": 1.531,
+  "esp32c6_min_ratio_per_operation": 1.442
+ }
+}

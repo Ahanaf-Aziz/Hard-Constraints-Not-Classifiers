@@ -1,0 +1,150 @@
+{
+ "pareto_optimal_by_floor": {
+  "floor1": [
+   "ML-DSA-44/m4f",
+   "ML-DSA-44/m4fstack",
+   "SPHINCS+-128s/clean"
+  ],
+  "floor3": [
+   "ML-DSA-65/m4f",
+   "ML-DSA-65/m4fstack"
+  ],
+  "floor5": [
+   "ML-DSA-87/m4f",
+   "ML-DSA-87/m4fstack"
+  ]
+ },
+ "mldsa_variant_dominance": {
+  "ML-DSA-44": {
+   "m4f_dominates_clean": true,
+   "m4f_vs_m4fstack_incomparable": true,
+   "time_ratio_m4fstack_over_m4f": 2.53,
+   "ram_ratio_m4f_over_m4fstack": 4.49,
+   "m4f": {
+    "time_ms": 282.9,
+    "ram_kib": 49.9
+   },
+   "m4fstack": {
+    "time_ms": 715.7,
+    "ram_kib": 11.1
+   },
+   "clean": {
+    "time_ms": 494.3,
+    "ram_kib": 56.9
+   }
+  },
+  "ML-DSA-65": {
+   "m4f_dominates_clean": true,
+   "m4f_vs_m4fstack_incomparable": true,
+   "time_ratio_m4fstack_over_m4f": 3.02,
+   "ram_ratio_m4f_over_m4fstack": 4.91,
+   "m4f": {
+    "time_ms": 463.5,
+    "ram_kib": 76.3
+   },
+   "m4fstack": {
+    "time_ms": 1398.6,
+    "ram_kib": 15.5
+   },
+   "clean": {
+    "time_ms": 789.2,
+    "ram_kib": 86.8
+   }
+  },
+  "ML-DSA-87": {
+   "m4f_dominates_clean": true,
+   "m4f_vs_m4fstack_incomparable": true,
+   "time_ratio_m4fstack_over_m4f": 2.99,
+   "ram_ratio_m4f_over_m4fstack": 5.92,
+   "m4f": {
+    "time_ms": 684.0,
+    "ram_kib": 117.2
+   },
+   "m4fstack": {
+    "time_ms": 2045.4,
+    "ram_kib": 19.8
+   },
+   "clean": {
+    "time_ms": 1105.5,
+    "ram_kib": 131.7
+   }
+  }
+ },
+ "sphincs": {
+  "s_line_time_ms": [
+   361365.1,
+   707301.7,
+   639453.3
+  ],
+  "s_line_time_monotone": false,
+  "s_vs_f_incomparable_on_time_and_wire": {
+   "128": true,
+   "192": true,
+   "256": true
+  }
+ },
+ "sweep_stats": {
+  "floor1": {
+   "cells": 99,
+   "unsat": 25,
+   "fastest_vs_leanest_disagree": 28,
+   "refC_infeasible_but_other_impl_feasible": 42,
+   "refC_infeasible_but_m4fstack_feasible": 42,
+   "fastest_choice_counts": {
+    "UNSAT": 25,
+    "ML-DSA-44/m4fstack": 42,
+    "ML-DSA-44/m4f": 32
+   }
+  },
+  "floor3": {
+   "cells": 99,
+   "unsat": 45,
+   "fastest_vs_leanest_disagree": 15,
+   "refC_infeasible_but_other_impl_feasible": 36,
+   "refC_infeasible_but_m4fstack_feasible": 30,
+   "fastest_choice_counts": {
+    "UNSAT": 45,
+    "ML-DSA-65/m4fstack": 30,
+    "ML-DSA-65/m4f": 24
+   }
+  },
+  "floor5": {
+   "cells": 99,
+   "unsat": 67,
+   "fastest_vs_leanest_disagree": 6,
+   "refC_infeasible_but_other_impl_feasible": 27,
+   "refC_infeasible_but_m4fstack_feasible": 21,
+   "fastest_choice_counts": {
+    "UNSAT": 67,
+    "ML-DSA-87/m4fstack": 18,
+    "ML-DSA-87/m4f": 14
+   }
+  }
+ },
+ "grid": {
+  "ram_kib": [
+   8,
+   12,
+   16,
+   20,
+   24,
+   32,
+   48,
+   64,
+   96,
+   128,
+   192
+  ],
+  "latency_ms": [
+   250,
+   500,
+   750,
+   1000,
+   1500,
+   2000,
+   3000,
+   5000,
+   10000
+  ]
+ }
+}

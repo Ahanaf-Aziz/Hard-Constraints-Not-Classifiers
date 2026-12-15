@@ -1,0 +1,887 @@
+{
+ "config": {
+  "n_seeds": 20,
+  "n_seeds_holdout": 50,
+  "n_estimators": 200,
+  "jitter_sd": 0.15,
+  "instance_seed": 42
+ },
+ "A_Lfloor_v1/KEM": {
+  "random_split": {
+   "rf_seed42": 1.0,
+   "knn1": 1.0,
+   "lr": 1.0,
+   "mlp16": 1.0,
+   "nn_distance_median": 0.0093
+  },
+  "holdout_v1": {
+   "n_test": 120,
+   "rf_seed42": 0.925,
+   "rf_mean": 0.5785,
+   "rf_sd": 0.2738,
+   "rf_min": 0.2,
+   "rf_median": 0.6292,
+   "rf_max": 0.9333,
+   "frac_seeds_ge_0.925": 0.06,
+   "const": 1.0,
+   "floor": 1.0
+  },
+  "loocv": {
+   "n_test_total": 540,
+   "rf": {
+    "n_seeds": 20,
+    "mean": 0.4447,
+    "sd": 0.0402,
+    "min": 0.3907,
+    "max": 0.5556,
+    "seed42_or_first": null
+   },
+   "const": 0.5556,
+   "floor": 1.0,
+   "knn1": 0.2222,
+   "lr": 0.3741,
+   "solver": 0.7778,
+   "per_fold": {
+    "low_power_sensor": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-512": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "smart_meter": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "industrial_gateway": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.3667,
+     "solver": 1.0
+    },
+    "medical_wearable": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 0.0,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 0.0
+    },
+    "automotive_ecu": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-1024": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 0.0
+    },
+    "mobile_phone": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-512": 60
+     },
+     "rf_mean": 0.1,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "edge_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "enterprise_workstation": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 0.9025,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "cloud_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-1024": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    }
+   }
+  }
+ },
+ "A_Lfloor_v1/SIG": {
+  "random_split": {
+   "rf_seed42": 1.0,
+   "knn1": 1.0,
+   "lr": 1.0,
+   "mlp16": 1.0,
+   "nn_distance_median": 0.009
+  },
+  "holdout_v1": {
+   "n_test": 120,
+   "rf_seed42": 0.9333,
+   "rf_mean": 0.6117,
+   "rf_sd": 0.2706,
+   "rf_min": 0.2,
+   "rf_median": 0.6917,
+   "rf_max": 0.9333,
+   "frac_seeds_ge_0.925": 0.08,
+   "const": 1.0,
+   "floor": 1.0
+  },
+  "loocv": {
+   "n_test_total": 540,
+   "rf": {
+    "n_seeds": 20,
+    "mean": 0.4461,
+    "sd": 0.0395,
+    "min": 0.3963,
+    "max": 0.5556,
+    "seed42_or_first": null
+   },
+   "const": 0.5556,
+   "floor": 1.0,
+   "knn1": 0.2222,
+   "lr": 0.3741,
+   "solver": 0.4444,
+   "per_fold": {
+    "low_power_sensor": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-44": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 0.0
+    },
+    "smart_meter": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-65": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 0.0
+    },
+    "industrial_gateway": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-65": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.3667,
+     "solver": 0.0
+    },
+    "medical_wearable": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-65": 60
+     },
+     "rf_mean": 0.0,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 0.0
+    },
+    "automotive_ecu": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-87": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 0.0
+    },
+    "mobile_phone": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-44": 60
+     },
+     "rf_mean": 0.1,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "edge_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-65": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "enterprise_workstation": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-65": 60
+     },
+     "rf_mean": 0.915,
+     "const": 1.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "cloud_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-87": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    }
+   }
+  }
+ },
+ "B_Lfeas_all/KEM": {
+  "loocv": {
+   "n_test_total": 840,
+   "rf": {
+    "n_seeds": 20,
+    "mean": 0.7143,
+    "sd": 0.0,
+    "min": 0.7143,
+    "max": 0.7143,
+    "seed42_or_first": null
+   },
+   "const": 0.0,
+   "floor": 0.8571,
+   "knn1": 0.5714,
+   "lr": 0.6429,
+   "solver": 1.0,
+   "per_fold": {
+    "low_power_sensor": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-512": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "smart_meter": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "industrial_gateway": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "medical_wearable": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 0.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "automotive_ecu": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 0.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "mobile_phone": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-512": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "edge_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "enterprise_workstation": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "cloud_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-1024": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "asset_tracker": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-512": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "smart_lock": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "protection_relay": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-1024": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "consumer_laptop": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-512": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "archive_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-KEM-1024": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    }
+   }
+  },
+  "loco": {
+   "n_test_total": 840,
+   "rf": {
+    "n_seeds": 20,
+    "mean": 0.1675,
+    "sd": 0.035,
+    "min": 0.031,
+    "max": 0.2298,
+    "seed42_or_first": null
+   },
+   "const": 0.0,
+   "floor": 0.8571,
+   "knn1": 0.0,
+   "lr": 0.0,
+   "solver": 1.0,
+   "per_fold": {
+    "m0plus_32cycle/L1": {
+     "n": 120,
+     "true_labels": {
+      "ML-KEM-512": 120
+     },
+     "rf_mean": 0.2058,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "m0plus_32cycle/L3": {
+     "n": 120,
+     "true_labels": {
+      "UNSAT": 60,
+      "ML-KEM-768": 60
+     },
+     "rf_mean": 0.0204,
+     "const": 0.0,
+     "floor": 0.5,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "native/L1": {
+     "n": 120,
+     "true_labels": {
+      "ML-KEM-512": 120
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "native/L3": {
+     "n": 120,
+     "true_labels": {
+      "ML-KEM-768": 120
+     },
+     "rf_mean": 0.9392,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "native/L5": {
+     "n": 120,
+     "true_labels": {
+      "ML-KEM-1024": 120
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "rp2040/L3": {
+     "n": 120,
+     "true_labels": {
+      "ML-KEM-768": 120
+     },
+     "rf_mean": 0.0071,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "rp2040/L5": {
+     "n": 120,
+     "true_labels": {
+      "UNSAT": 60,
+      "ML-KEM-1024": 60
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 0.5,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    }
+   }
+  }
+ },
+ "B_Lfeas_all/SIG": {
+  "loocv": {
+   "n_test_total": 840,
+   "rf": {
+    "n_seeds": 20,
+    "mean": 0.9495,
+    "sd": 0.0155,
+    "min": 0.9119,
+    "max": 0.956,
+    "seed42_or_first": null
+   },
+   "const": 0.5274,
+   "floor": 0.4726,
+   "knn1": 0.8845,
+   "lr": 0.8845,
+   "solver": 1.0,
+   "per_fold": {
+    "low_power_sensor": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "smart_meter": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "industrial_gateway": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "medical_wearable": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "automotive_ecu": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "mobile_phone": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-44": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "edge_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-65": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "enterprise_workstation": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-65": 60
+     },
+     "rf_mean": 0.9092,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "cloud_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-87": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "asset_tracker": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "smart_lock": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-65": 37,
+      "UNSAT": 23
+     },
+     "rf_mean": 0.3833,
+     "const": 0.3833,
+     "floor": 0.6167,
+     "knn1": 0.3833,
+     "lr": 0.3833,
+     "solver": 1.0
+    },
+    "protection_relay": {
+     "n": 60,
+     "true_labels": {
+      "UNSAT": 60
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "consumer_laptop": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-44": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "archive_server": {
+     "n": 60,
+     "true_labels": {
+      "ML-DSA-87": 60
+     },
+     "rf_mean": 1.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    }
+   }
+  },
+  "loco": {
+   "n_test_total": 840,
+   "rf": {
+    "n_seeds": 20,
+    "mean": 0.5274,
+    "sd": 0.0,
+    "min": 0.5274,
+    "max": 0.5274,
+    "seed42_or_first": null
+   },
+   "const": 0.5274,
+   "floor": 0.4726,
+   "knn1": 0.5274,
+   "lr": 0.4548,
+   "solver": 1.0,
+   "per_fold": {
+    "m0plus_32cycle/L1": {
+     "n": 120,
+     "true_labels": {
+      "UNSAT": 120
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 0.4917,
+     "solver": 1.0
+    },
+    "m0plus_32cycle/L3": {
+     "n": 120,
+     "true_labels": {
+      "UNSAT": 83,
+      "ML-DSA-65": 37
+     },
+     "rf_mean": 0.6917,
+     "const": 0.6917,
+     "floor": 0.3083,
+     "knn1": 0.6917,
+     "lr": 0.6917,
+     "solver": 1.0
+    },
+    "native/L1": {
+     "n": 120,
+     "true_labels": {
+      "ML-DSA-44": 120
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "native/L3": {
+     "n": 120,
+     "true_labels": {
+      "ML-DSA-65": 120
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "native/L5": {
+     "n": 120,
+     "true_labels": {
+      "ML-DSA-87": 120
+     },
+     "rf_mean": 0.0,
+     "const": 0.0,
+     "floor": 1.0,
+     "knn1": 0.0,
+     "lr": 0.0,
+     "solver": 1.0
+    },
+    "rp2040/L3": {
+     "n": 120,
+     "true_labels": {
+      "UNSAT": 120
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    },
+    "rp2040/L5": {
+     "n": 120,
+     "true_labels": {
+      "UNSAT": 120
+     },
+     "rf_mean": 1.0,
+     "const": 1.0,
+     "floor": 0.0,
+     "knn1": 1.0,
+     "lr": 1.0,
+     "solver": 1.0
+    }
+   }
+  }
+ }
+}

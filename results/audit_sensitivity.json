@@ -1,0 +1,875 @@
+{
+ "baseline": {
+  "unsat_v1": 7,
+  "n_v1": 18,
+  "unsat_all": 9,
+  "n_all": 28,
+  "unsat_cases": [
+   "low_power_sensor/SIG",
+   "smart_meter/SIG",
+   "industrial_gateway/SIG",
+   "medical_wearable/KEM",
+   "medical_wearable/SIG",
+   "automotive_ecu/KEM",
+   "automotive_ecu/SIG",
+   "asset_tracker/SIG",
+   "protection_relay/SIG"
+  ]
+ },
+ "multiplier_new_unsat": {
+  "1.31": [],
+  "1.5": [],
+  "1.6": [],
+  "2.55": [
+   "smart_lock/SIG"
+  ],
+  "4.1": [
+   "low_power_sensor/KEM",
+   "smart_lock/SIG"
+  ]
+ },
+ "roles": {
+  "SIG=signer/KEM=responder": {
+   "unsat_v1": 5,
+   "n_v1": 18,
+   "unsat_all": 7,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "SIG=signer/KEM=initiator": {
+   "unsat_v1": 6,
+   "n_v1": 18,
+   "unsat_all": 8,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "SIG=signer/KEM=full": {
+   "unsat_v1": 7,
+   "n_v1": 18,
+   "unsat_all": 9,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/KEM",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "SIG=verifier/KEM=responder": {
+   "unsat_v1": 3,
+   "n_v1": 18,
+   "unsat_all": 4,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG"
+   ]
+  },
+  "SIG=verifier/KEM=initiator": {
+   "unsat_v1": 4,
+   "n_v1": 18,
+   "unsat_all": 5,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG"
+   ]
+  },
+  "SIG=verifier/KEM=full": {
+   "unsat_v1": 5,
+   "n_v1": 18,
+   "unsat_all": 6,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "medical_wearable/KEM",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG"
+   ]
+  },
+  "SIG=full/KEM=responder": {
+   "unsat_v1": 5,
+   "n_v1": 18,
+   "unsat_all": 7,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "SIG=full/KEM=initiator": {
+   "unsat_v1": 6,
+   "n_v1": 18,
+   "unsat_all": 8,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "SIG=full/KEM=full": {
+   "unsat_v1": 7,
+   "n_v1": 18,
+   "unsat_all": 9,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/KEM",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  }
+ },
+ "roles_by_family": {
+  "SIG/signer": {
+   "unsat_v1": 5,
+   "n_v1": 9,
+   "unsat_all": 7,
+   "n_all": 14,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "SIG/verifier": {
+   "unsat_v1": 3,
+   "n_v1": 9,
+   "unsat_all": 4,
+   "n_all": 14,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG"
+   ]
+  },
+  "SIG/full": {
+   "unsat_v1": 5,
+   "n_v1": 9,
+   "unsat_all": 7,
+   "n_all": 14,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "KEM/responder": {
+   "unsat_v1": 0,
+   "n_v1": 9,
+   "unsat_all": 0,
+   "n_all": 14,
+   "unsat_cases": []
+  },
+  "KEM/initiator": {
+   "unsat_v1": 1,
+   "n_v1": 9,
+   "unsat_all": 1,
+   "n_all": 14,
+   "unsat_cases": [
+    "automotive_ecu/KEM"
+   ]
+  },
+  "KEM/full": {
+   "unsat_v1": 2,
+   "n_v1": 9,
+   "unsat_all": 2,
+   "n_all": 14,
+   "unsat_cases": [
+    "medical_wearable/KEM",
+    "automotive_ecu/KEM"
+   ]
+  }
+ },
+ "budget_scaling": {
+  "0.5": {
+   "unsat_v1": 8,
+   "n_v1": 18,
+   "unsat_all": 13,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/KEM",
+    "industrial_gateway/SIG",
+    "medical_wearable/KEM",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/KEM",
+    "asset_tracker/SIG",
+    "smart_lock/SIG",
+    "protection_relay/KEM",
+    "protection_relay/SIG"
+   ]
+  },
+  "0.75": {
+   "unsat_v1": 7,
+   "n_v1": 18,
+   "unsat_all": 10,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/KEM",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "smart_lock/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "1.0": {
+   "unsat_v1": 7,
+   "n_v1": 18,
+   "unsat_all": 9,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/KEM",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "1.5": {
+   "unsat_v1": 6,
+   "n_v1": 18,
+   "unsat_all": 8,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "2.0": {
+   "unsat_v1": 4,
+   "n_v1": 18,
+   "unsat_all": 6,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "3.0": {
+   "unsat_v1": 3,
+   "n_v1": 18,
+   "unsat_all": 4,
+   "n_all": 28,
+   "unsat_cases": [
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "5.0": {
+   "unsat_v1": 3,
+   "n_v1": 18,
+   "unsat_all": 4,
+   "n_all": 28,
+   "unsat_cases": [
+    "industrial_gateway/SIG",
+    "medical_wearable/SIG",
+    "automotive_ecu/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "10.0": {
+   "unsat_v1": 2,
+   "n_v1": 18,
+   "unsat_all": 2,
+   "n_all": 28,
+   "unsat_cases": [
+    "industrial_gateway/SIG",
+    "automotive_ecu/SIG"
+   ]
+  }
+ },
+ "rp2040_ram_132": {
+  "unsat_v1": 7,
+  "n_v1": 18,
+  "unsat_all": 9,
+  "n_all": 28,
+  "unsat_cases": [
+   "low_power_sensor/SIG",
+   "smart_meter/SIG",
+   "industrial_gateway/SIG",
+   "medical_wearable/KEM",
+   "medical_wearable/SIG",
+   "automotive_ecu/KEM",
+   "automotive_ecu/SIG",
+   "asset_tracker/SIG",
+   "protection_relay/SIG"
+  ]
+ },
+ "o3_tail_mldsa44": {
+  "unsat_v1": 7,
+  "n_v1": 18,
+  "unsat_all": 9,
+  "n_all": 28,
+  "unsat_cases": [
+   "low_power_sensor/SIG",
+   "smart_meter/SIG",
+   "industrial_gateway/SIG",
+   "medical_wearable/KEM",
+   "medical_wearable/SIG",
+   "automotive_ecu/KEM",
+   "automotive_ecu/SIG",
+   "asset_tracker/SIG",
+   "protection_relay/SIG"
+  ]
+ },
+ "lean_ram_whatif": {
+  "ratios": {
+   "ML-DSA-44": {
+    "time_ratio_m4fstack_over_clean": 1.448,
+    "ram_kib_m4fstack": 11.1
+   },
+   "ML-DSA-65": {
+    "time_ratio_m4fstack_over_clean": 1.772,
+    "ram_kib_m4fstack": 15.5
+   },
+   "ML-DSA-87": {
+    "time_ratio_m4fstack_over_clean": 1.85,
+    "ram_kib_m4fstack": 19.8
+   }
+  },
+  "unsat_v1": 7,
+  "n_v1": 18,
+  "unsat_all": 10,
+  "n_all": 28,
+  "unsat_cases": [
+   "low_power_sensor/SIG",
+   "smart_meter/SIG",
+   "industrial_gateway/SIG",
+   "medical_wearable/KEM",
+   "medical_wearable/SIG",
+   "automotive_ecu/KEM",
+   "automotive_ecu/SIG",
+   "asset_tracker/SIG",
+   "smart_lock/SIG",
+   "protection_relay/SIG"
+  ]
+ },
+ "lean_ram_whatif_sig_roles": {
+  "signer": {
+   "unsat_v1": 7,
+   "n_v1": 18,
+   "unsat_all": 9,
+   "n_all": 28,
+   "unsat_cases": [
+    "low_power_sensor/SIG",
+    "smart_meter/SIG",
+    "industrial_gateway/SIG",
+    "medical_wearable/KEM",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "asset_tracker/SIG",
+    "protection_relay/SIG"
+   ]
+  },
+  "verifier": {
+   "unsat_v1": 5,
+   "n_v1": 18,
+   "unsat_all": 6,
+   "n_all": 28,
+   "unsat_cases": [
+    "industrial_gateway/SIG",
+    "medical_wearable/KEM",
+    "medical_wearable/SIG",
+    "automotive_ecu/KEM",
+    "automotive_ecu/SIG",
+    "protection_relay/SIG"
+   ]
+  }
+ },
+ "monotonicity": {
+  "min_consecutive_ratio": {
+   "native/KEM/time_ms": 1.373,
+   "native/KEM/tail_ms": 1.373,
+   "native/KEM/wire_bytes": 1.38,
+   "native/SIG/time_ms": 1.453,
+   "native/SIG/tail_ms": 1.269,
+   "native/SIG/wire_bytes": 1.367,
+   "rp2040/KEM/time_ms": 1.514,
+   "rp2040/KEM/tail_ms": 1.514,
+   "rp2040/KEM/ram_kib": 1.386,
+   "rp2040/KEM/energy_mj": 1.514,
+   "rp2040/KEM/wire_bytes": 1.38,
+   "rp2040/SIG/time_ms": 1.485,
+   "rp2040/SIG/tail_ms": 1.243,
+   "rp2040/SIG/ram_kib": 1.517,
+   "rp2040/SIG/energy_mj": 1.485,
+   "rp2040/SIG/wire_bytes": 1.367,
+   "m0plus_32cycle/KEM/time_ms": 1.514,
+   "m0plus_32cycle/KEM/tail_ms": 1.514,
+   "m0plus_32cycle/KEM/ram_kib": 1.386,
+   "m0plus_32cycle/KEM/energy_mj": 1.514,
+   "m0plus_32cycle/KEM/wire_bytes": 1.38,
+   "m0plus_32cycle/SIG/time_ms": 1.485,
+   "m0plus_32cycle/SIG/tail_ms": 1.243,
+   "m0plus_32cycle/SIG/ram_kib": 1.517,
+   "m0plus_32cycle/SIG/energy_mj": 1.485,
+   "m0plus_32cycle/SIG/wire_bytes": 1.367
+  },
+  "native_time_bootstrap": {
+   "KEM": {
+    "min_ratio_p2.5": 1.369,
+    "min_ratio_median": 1.373,
+    "n_boot": 1000,
+    "n_nonmonotone": 0
+   },
+   "SIG": {
+    "min_ratio_p2.5": 1.395,
+    "min_ratio_median": 1.454,
+    "n_boot": 1000,
+    "n_nonmonotone": 0
+   }
+  },
+  "overall_min_ratio": 1.243,
+  "min_ratio_by_role": {
+   "SIG=signer/KEM=responder": 1.18,
+   "SIG=signer/KEM=initiator": 1.18,
+   "SIG=signer/KEM=full": 1.18,
+   "SIG=verifier/KEM=responder": 1.342,
+   "SIG=verifier/KEM=initiator": 1.367,
+   "SIG=verifier/KEM=full": 1.367,
+   "SIG=full/KEM=responder": 1.243,
+   "SIG=full/KEM=initiator": 1.243,
+   "SIG=full/KEM=full": 1.243
+  },
+  "min_ratio_lean_ram": {
+   "full": 1.269,
+   "signer": 1.223,
+   "verifier": 1.277
+  }
+ },
+ "table": [
+  {
+   "device": "low_power_sensor",
+   "family": "KEM",
+   "floor_set": "ML-KEM-512",
+   "label": "ML-KEM-512",
+   "mean_ratio": 0.107,
+   "tail_ratio": 0.107,
+   "ram_ratio": 0.394,
+   "energy_ratio": 0.424,
+   "violations": "none"
+  },
+  {
+   "device": "low_power_sensor",
+   "family": "SIG",
+   "floor_set": "ML-DSA-44",
+   "label": "UNSAT",
+   "mean_ratio": 0.728,
+   "tail_ratio": 2.004,
+   "ram_ratio": 1.775,
+   "energy_ratio": 2.883,
+   "violations": "RAM+energy"
+  },
+  {
+   "device": "smart_meter",
+   "family": "KEM",
+   "floor_set": "ML-KEM-768",
+   "label": "ML-KEM-768",
+   "mean_ratio": 0.283,
+   "tail_ratio": 0.283,
+   "ram_ratio": 0.072,
+   "energy_ratio": 0.09,
+   "violations": "none"
+  },
+  {
+   "device": "smart_meter",
+   "family": "SIG",
+   "floor_set": "ML-DSA-65",
+   "label": "UNSAT",
+   "mean_ratio": 1.986,
+   "tail_ratio": 5.467,
+   "ram_ratio": 0.328,
+   "energy_ratio": 0.629,
+   "violations": "latency"
+  },
+  {
+   "device": "industrial_gateway",
+   "family": "KEM",
+   "floor_set": "ML-KEM-768",
+   "label": "ML-KEM-768",
+   "mean_ratio": 0.566,
+   "tail_ratio": 0.566,
+   "ram_ratio": 0.072,
+   "energy_ratio": 0.045,
+   "violations": "none"
+  },
+  {
+   "device": "industrial_gateway",
+   "family": "SIG",
+   "floor_set": "ML-DSA-65",
+   "label": "UNSAT",
+   "mean_ratio": 3.972,
+   "tail_ratio": 10.934,
+   "ram_ratio": 0.328,
+   "energy_ratio": 0.315,
+   "violations": "latency"
+  },
+  {
+   "device": "medical_wearable",
+   "family": "KEM",
+   "floor_set": "ML-KEM-768",
+   "label": "UNSAT",
+   "mean_ratio": 0.283,
+   "tail_ratio": 0.283,
+   "ram_ratio": 0.378,
+   "energy_ratio": 1.345,
+   "violations": "energy"
+  },
+  {
+   "device": "medical_wearable",
+   "family": "SIG",
+   "floor_set": "ML-DSA-65",
+   "label": "UNSAT",
+   "mean_ratio": 1.986,
+   "tail_ratio": 5.467,
+   "ram_ratio": 1.734,
+   "energy_ratio": 9.437,
+   "violations": "latency+RAM+energy"
+  },
+  {
+   "device": "automotive_ecu",
+   "family": "KEM",
+   "floor_set": "ML-KEM-1024",
+   "label": "UNSAT",
+   "mean_ratio": 1.715,
+   "tail_ratio": 1.715,
+   "ram_ratio": 0.099,
+   "energy_ratio": 0.034,
+   "violations": "latency"
+  },
+  {
+   "device": "automotive_ecu",
+   "family": "SIG",
+   "floor_set": "ML-DSA-87",
+   "label": "UNSAT",
+   "mean_ratio": 11.794,
+   "tail_ratio": 27.18,
+   "ram_ratio": 0.498,
+   "energy_ratio": 0.234,
+   "violations": "latency"
+  },
+  {
+   "device": "mobile_phone",
+   "family": "KEM",
+   "floor_set": "ML-KEM-512",
+   "label": "ML-KEM-512",
+   "mean_ratio": 0.0,
+   "tail_ratio": 0.0,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "mobile_phone",
+   "family": "SIG",
+   "floor_set": "ML-DSA-44",
+   "label": "ML-DSA-44",
+   "mean_ratio": 0.0,
+   "tail_ratio": 0.001,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "edge_server",
+   "family": "KEM",
+   "floor_set": "ML-KEM-768",
+   "label": "ML-KEM-768",
+   "mean_ratio": 0.002,
+   "tail_ratio": 0.002,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "edge_server",
+   "family": "SIG",
+   "floor_set": "ML-DSA-65",
+   "label": "ML-DSA-65",
+   "mean_ratio": 0.009,
+   "tail_ratio": 0.024,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "enterprise_workstation",
+   "family": "KEM",
+   "floor_set": "ML-KEM-768",
+   "label": "ML-KEM-768",
+   "mean_ratio": 0.0,
+   "tail_ratio": 0.0,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "enterprise_workstation",
+   "family": "SIG",
+   "floor_set": "ML-DSA-65",
+   "label": "ML-DSA-65",
+   "mean_ratio": 0.001,
+   "tail_ratio": 0.002,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "cloud_server",
+   "family": "KEM",
+   "floor_set": "ML-KEM-1024",
+   "label": "ML-KEM-1024",
+   "mean_ratio": 0.0,
+   "tail_ratio": 0.0,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "cloud_server",
+   "family": "SIG",
+   "floor_set": "ML-DSA-87",
+   "label": "ML-DSA-87",
+   "mean_ratio": 0.0,
+   "tail_ratio": 0.0,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "asset_tracker",
+   "family": "KEM",
+   "floor_set": "ML-KEM-512",
+   "label": "ML-KEM-512",
+   "mean_ratio": 0.054,
+   "tail_ratio": 0.054,
+   "ram_ratio": 0.525,
+   "energy_ratio": 0.283,
+   "violations": "none"
+  },
+  {
+   "device": "asset_tracker",
+   "family": "SIG",
+   "floor_set": "ML-DSA-44",
+   "label": "UNSAT",
+   "mean_ratio": 0.364,
+   "tail_ratio": 1.002,
+   "ram_ratio": 2.367,
+   "energy_ratio": 1.922,
+   "violations": "RAM+energy"
+  },
+  {
+   "device": "smart_lock",
+   "family": "KEM",
+   "floor_set": "ML-KEM-768",
+   "label": "ML-KEM-768",
+   "mean_ratio": 0.106,
+   "tail_ratio": 0.106,
+   "ram_ratio": 0.197,
+   "energy_ratio": 0.112,
+   "violations": "none"
+  },
+  {
+   "device": "smart_lock",
+   "family": "SIG",
+   "floor_set": "ML-DSA-65",
+   "label": "ML-DSA-65",
+   "mean_ratio": 0.745,
+   "tail_ratio": 2.05,
+   "ram_ratio": 0.903,
+   "energy_ratio": 0.786,
+   "violations": "none"
+  },
+  {
+   "device": "protection_relay",
+   "family": "KEM",
+   "floor_set": "ML-KEM-1024",
+   "label": "ML-KEM-1024",
+   "mean_ratio": 0.572,
+   "tail_ratio": 0.572,
+   "ram_ratio": 0.099,
+   "energy_ratio": 0.045,
+   "violations": "none"
+  },
+  {
+   "device": "protection_relay",
+   "family": "SIG",
+   "floor_set": "ML-DSA-87",
+   "label": "UNSAT",
+   "mean_ratio": 3.931,
+   "tail_ratio": 9.06,
+   "ram_ratio": 0.498,
+   "energy_ratio": 0.311,
+   "violations": "latency"
+  },
+  {
+   "device": "consumer_laptop",
+   "family": "KEM",
+   "floor_set": "ML-KEM-512",
+   "label": "ML-KEM-512",
+   "mean_ratio": 0.0,
+   "tail_ratio": 0.0,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "consumer_laptop",
+   "family": "SIG",
+   "floor_set": "ML-DSA-44",
+   "label": "ML-DSA-44",
+   "mean_ratio": 0.001,
+   "tail_ratio": 0.002,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "archive_server",
+   "family": "KEM",
+   "floor_set": "ML-KEM-1024",
+   "label": "ML-KEM-1024",
+   "mean_ratio": 0.0,
+   "tail_ratio": 0.0,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  },
+  {
+   "device": "archive_server",
+   "family": "SIG",
+   "floor_set": "ML-DSA-87",
+   "label": "ML-DSA-87",
+   "mean_ratio": 0.0,
+   "tail_ratio": 0.0,
+   "ram_ratio": null,
+   "energy_ratio": null,
+   "violations": "none"
+  }
+ ],
+ "sphincs_m4": {
+  "SPHINCS+-128s": {
+   "keygen_ms": 41988.8,
+   "sign_ms": 319064.9,
+   "verify_ms": 311.3,
+   "sign_ms_at_125MHz": 61260.5,
+   "verify_ms_at_125MHz": 59.8
+  },
+  "SPHINCS+-128f": {
+   "keygen_ms": 656.0,
+   "sign_ms": 15357.3,
+   "verify_ms": 913.5,
+   "sign_ms_at_125MHz": 2948.6,
+   "verify_ms_at_125MHz": 175.4
+  },
+  "SPHINCS+-192s": {
+   "keygen_ms": 62902.3,
+   "sign_ms": 643837.1,
+   "verify_ms": 562.3,
+   "sign_ms_at_125MHz": 123616.7,
+   "verify_ms_at_125MHz": 108.0
+  },
+  "SPHINCS+-192f": {
+   "keygen_ms": 982.1,
+   "sign_ms": 27766.6,
+   "verify_ms": 1477.4,
+   "sign_ms_at_125MHz": 5331.2,
+   "verify_ms_at_125MHz": 283.7
+  },
+  "SPHINCS+-256s": {
+   "keygen_ms": 41710.0,
+   "sign_ms": 596925.1,
+   "verify_ms": 818.2,
+   "sign_ms_at_125MHz": 114609.6,
+   "verify_ms_at_125MHz": 157.1
+  },
+  "SPHINCS+-256f": {
+   "keygen_ms": 2607.6,
+   "sign_ms": 57407.0,
+   "verify_ms": 1554.3,
+   "sign_ms_at_125MHz": 11022.1,
+   "verify_ms_at_125MHz": 298.4
+  }
+ },
+ "sphincs_fastest_sign_over_mldsa44_clean_sign": 46.5
+}
