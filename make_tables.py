@@ -65,7 +65,7 @@ def main():
     L = A["lean_ram_whatif"]
     LR = A["lean_ram_whatif_sig_roles"]
     rob = [
-        ("Reference implementations, full cost", u(A["baseline"])),
+        ("Reference implementations, full exchange", u(A["baseline"])),
         ("ML-DSA-44 tail cost from the ${-}$O3 campaign", u(A["o3_tail_mldsa44"])),
         ("RP2040 RAM budget 132~KiB (half the SRAM)", u(A["rp2040_ram_132"])),
         ("\\midrule 32-cycle multiplier (derived) $1.31$--$1.6\\times$",
